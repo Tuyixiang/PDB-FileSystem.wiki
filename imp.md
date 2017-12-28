@@ -11,6 +11,7 @@
 ## 实例2：
 
 `cd /dir
+
 imp /files/a.txt`
 
 将/files/a.txt放在虚拟硬盘的当前目录（/dir）下。
