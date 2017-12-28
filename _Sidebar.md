@@ -11,6 +11,6 @@
   * echo
   * cat
   * rm
-  * df
+  * [df](https://github.com/Tuyixiang/PDB-FileSystem/wiki/df)
   * [imp](https://github.com/Tuyixiang/PDB-FileSystem/wiki/imp)
   * [exp](https://github.com/Tuyixiang/PDB-FileSystem/wiki/exp)
