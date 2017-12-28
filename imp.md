@@ -1,4 +1,3 @@
-# imp 命令
 ## imp $ext_path [$path]
 
 将外部文件导入虚拟硬盘
