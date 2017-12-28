@@ -11,5 +11,5 @@
   * cat
   * rm
   * df
-  * imp
-  * exp
+  * [imp](https://github.com/Tuyixiang/PDB-FileSystem/wiki/imp)
+  * [exp](https://github.com/Tuyixiang/PDB-FileSystem/wiki/exp)
